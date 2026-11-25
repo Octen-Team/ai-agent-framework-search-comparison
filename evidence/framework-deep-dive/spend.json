@@ -1,0 +1,17 @@
+{
+  "combined_ceiling_usd": 5.0,
+  "new_deep_dive_reservations_usd": 1.306159,
+  "deep_dive_phases_usd": {
+    "slow-retry": 0.3021905,
+    "partial-failure": 0.32007525,
+    "serial-batch": 0.31167325,
+    "raised-exception": 0.24311025,
+    "langgraph-resume": 0.0146245,
+    "agents-manager": 0.0376195,
+    "evidence-replay": 0.0711465,
+    "raised-exception-langchain-retry": 0.00571925
+  },
+  "combined_estimated_reservations_usd": 2.71885425,
+  "remaining_estimated_usd": 2.28114575,
+  "actual_billed_usd": null
+}

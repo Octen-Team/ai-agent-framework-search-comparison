@@ -1,0 +1,33 @@
+{
+  "adapters": [
+    "plain",
+    "langgraph",
+    "pydantic-ai",
+    "vercel"
+  ],
+  "profile": "core",
+  "repeat": 2,
+  "jobs": 1,
+  "date": "2026-11-23",
+  "budget": 5.0,
+  "mode": "mock",
+  "case_count": 32,
+  "cases": [
+    [
+      "agent",
+      "parallel"
+    ],
+    [
+      "agent",
+      "sequential"
+    ],
+    [
+      "required",
+      "parallel"
+    ],
+    [
+      "recover",
+      "parallel"
+    ]
+  ]
+}

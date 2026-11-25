@@ -1,0 +1,65 @@
+{
+  "adapters": [
+    "plain",
+    "langchain",
+    "langgraph",
+    "openai-agents",
+    "pydantic-ai",
+    "crewai",
+    "llamaindex",
+    "google-adk",
+    "microsoft",
+    "haystack",
+    "smolagents",
+    "strands",
+    "agno",
+    "camel",
+    "mastra",
+    "vercel"
+  ],
+  "profile": "full",
+  "repeat": 1,
+  "jobs": 5,
+  "date": "2026-11-23",
+  "budget": 5.0,
+  "mode": "mock",
+  "case_count": 144,
+  "cases": [
+    [
+      "agent",
+      "parallel"
+    ],
+    [
+      "agent",
+      "sequential"
+    ],
+    [
+      "required",
+      "parallel"
+    ],
+    [
+      "recover",
+      "parallel"
+    ],
+    [
+      "missing",
+      "parallel"
+    ],
+    [
+      "conflict",
+      "parallel"
+    ],
+    [
+      "permanent",
+      "parallel"
+    ],
+    [
+      "tool-limit",
+      "parallel"
+    ],
+    [
+      "no-search",
+      "parallel"
+    ]
+  ]
+}

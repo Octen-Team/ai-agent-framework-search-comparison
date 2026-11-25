@@ -1,0 +1,81 @@
+{
+  "case": "pydantic-ai",
+  "condition": "all",
+  "repeat": 2,
+  "source_trace": "evidence/framework-live-current/frameworks/pydantic-ai--agent--parallel--r1/trace.jsonl",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "evidence_calls": 3,
+  "evidence_urls": [
+    "https://checkthat.ai/brands/clickup/pricing",
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://clickup.com/pricing",
+    "https://help.clickup.com/hc/de/articles/10129535087383-Einf%C3%BChrung-in-die-Preisgestaltung",
+    "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+    "https://help.clickup.com/hc/it/articles/6305105918615-Google-Single-Sign-On",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/pricing",
+    "https://www.onethreadapp.com/blog/clickup-pricing/",
+    "https://www.usecarly.com/blog/linear-pricing/",
+    "https://www.vendr.com/marketplace/clickup"
+  ],
+  "http_status": 200,
+  "status": "ok",
+  "score": {
+    "verified_slots": 6,
+    "slots": 6,
+    "reference_date": "2026-11-23",
+    "reference_date_matches": true,
+    "correct_slots_against_reference": 6,
+    "citations": 8,
+    "retrieved_citations": 8,
+    "vendor_domain_citations": 8,
+    "human_entailment": null
+  },
+  "facts": {
+    "linear_price": {
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_teams": {
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_insights": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "clickup_price": {
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    },
+    "clickup_automations": {
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://clickup.com/pricing",
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ]
+    },
+    "clickup_google_sso": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://clickup.com/pricing",
+        "https://help.clickup.com/hc/it/articles/6305105918615-Google-Single-Sign-On"
+      ]
+    }
+  },
+  "reserved_usd": 0.00540225
+}

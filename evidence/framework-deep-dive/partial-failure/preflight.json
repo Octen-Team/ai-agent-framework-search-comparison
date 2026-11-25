@@ -1,0 +1,12 @@
+{
+  "openai_model_lookup": {
+    "status": "ok",
+    "http_status": 200,
+    "error_code": null,
+    "error_type": null,
+    "model": "gpt-5.4-mini-2026-03-17"
+  },
+  "octen_key_present_in_dotenv": true,
+  "credential_source": ".env",
+  "status": "ok"
+}

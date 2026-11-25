@@ -1,0 +1,25 @@
+{
+  "adapters": [
+    "plain",
+    "langgraph",
+    "pydantic-ai",
+    "vercel"
+  ],
+  "profile": "sufficiency",
+  "repeat": 1,
+  "jobs": 2,
+  "date": "2026-11-23",
+  "budget": 5.0,
+  "mode": "mock",
+  "case_count": 8,
+  "cases": [
+    [
+      "agent",
+      "parallel"
+    ],
+    [
+      "sufficient-first-pass",
+      "parallel"
+    ]
+  ]
+}

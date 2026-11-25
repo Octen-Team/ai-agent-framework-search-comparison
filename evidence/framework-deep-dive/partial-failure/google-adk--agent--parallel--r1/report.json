@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-11-23",
+  "facts": [
+    {
+      "id": "linear_price",
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "Linear Business shows $16 per user/month billed yearly."
+    },
+    {
+      "id": "linear_teams",
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "The pricing table shows Business includes Unlimited teams."
+    },
+    {
+      "id": "linear_insights",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing?ef=glancefyi"
+      ],
+      "note": "The Business plan feature list includes Linear Insights."
+    },
+    {
+      "id": "clickup_price",
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "ClickUp Business shows $17 per user/month billed yearly."
+    },
+    {
+      "id": "clickup_automations",
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "note": "The Business plan allows 10,000 Actions per month per Workspace."
+    },
+    {
+      "id": "clickup_google_sso",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://help.clickup.com/hc/en-us/articles/6305043992343-Intro-to-single-sign-on-SSO",
+        "https://clickup.com/pricing"
+      ],
+      "note": "Google SSO is listed as available on the Business Plan and above, and the pricing page includes Google SSO for Business."
+    }
+  ],
+  "summary": "As of 2026-11-23, Linear Business is publicly advertised at $16 per user/month billed yearly, includes unlimited teams, and includes Linear Insights. ClickUp Business is publicly advertised at $17 per user/month billed yearly, includes 10,000 automation actions per Workspace per month, and includes Google SSO."
+}

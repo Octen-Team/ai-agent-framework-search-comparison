@@ -1,0 +1,30 @@
+{
+  "combined_ceiling_usd": 5.0,
+  "before_deep_dive": {
+    "combined_ceiling_usd": 5.0,
+    "prior_estimated_reservations_usd": 0.5341,
+    "credential_check_reservations_usd": 0.01,
+    "live_agent_runs": 50,
+    "live_agent_audited_passes": 47,
+    "live_agents_usage_at_public_rates_usd": 0.41259525,
+    "new_live_agents_conservative_reservations_usd": 0.86859525,
+    "combined_estimated_reservations_usd": 1.41269525,
+    "remaining_estimated_usd": 3.58730475,
+    "actual_billed_usd": null,
+    "last_phase_evidence": "framework-live-current/diagnostic-repeat/spend.json"
+  },
+  "new_deep_dive_reservations_usd": 1.306159,
+  "deep_dive_phases_usd": {
+    "slow-retry": 0.3021905,
+    "partial-failure": 0.32007525,
+    "serial-batch": 0.31167325,
+    "raised-exception": 0.24311025,
+    "langgraph-resume": 0.0146245,
+    "agents-manager": 0.0376195,
+    "evidence-replay": 0.0711465,
+    "raised-exception-langchain-retry": 0.00571925
+  },
+  "combined_estimated_reservations_usd": 2.71885425,
+  "remaining_estimated_usd": 2.28114575,
+  "actual_billed_usd": null
+}

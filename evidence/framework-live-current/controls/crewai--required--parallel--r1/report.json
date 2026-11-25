@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-11-23",
+  "facts": [
+    {
+      "id": "linear_price",
+      "status": "verified",
+      "value": "15",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "Business annual billing is shown at $15 per user per month on the pricing page."
+    },
+    {
+      "id": "linear_teams",
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "The Business plan lists Teams as Unlimited."
+    },
+    {
+      "id": "linear_insights",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/features/insights"
+      ],
+      "note": "Linear states that Insights is available on the Linear Business plan."
+    },
+    {
+      "id": "clickup_price",
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "Business annual billing is shown at $17 per user per month."
+    },
+    {
+      "id": "clickup_automations",
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "The Business plan includes 10K automations per month, i.e. 10,000 workspace automation actions monthly."
+    },
+    {
+      "id": "clickup_google_sso",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "The pricing page shows Google SSO included on the Business plan."
+    }
+  ],
+  "summary": "As of 2026-11-23, Linear Business is advertised at $15/user/month billed annually with unlimited teams and Insights included. ClickUp Business is advertised at $17/user/month billed annually with 10,000 automation actions per workspace per month and Google SSO included."
+}

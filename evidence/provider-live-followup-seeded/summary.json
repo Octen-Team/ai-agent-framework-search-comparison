@@ -1,0 +1,291 @@
+{
+  "mode": "provider-only-live",
+  "status": "completed",
+  "budget_ceiling_usd": 0.1,
+  "estimated_committed_usd": 0.054,
+  "config": {
+    "queries": {
+      "linear": "Linear Business plan pricing annual per user unlimited teams Linear Insights",
+      "clickup": "ClickUp Business plan pricing billed annually Google SSO monthly Workspace automation action limit",
+      "comparison": "Compare Linear Business and ClickUp Business plan annual seat pricing Linear team limit and ClickUp monthly Workspace automation actions",
+      "follow-up": "ClickUp Business 10000 actions per month Workspace Automations feature availability and limits site:help.clickup.com"
+    },
+    "extraction_urls": [
+      "https://linear.app/pricing",
+      "https://clickup.com/pricing",
+      "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+    ],
+    "repeat": 2,
+    "count": 4,
+    "highlight_max_tokens": 256,
+    "only": "follow-up",
+    "sdk_enabled": false,
+    "httpx_version": "0.28.1"
+  },
+  "cases": [
+    {
+      "variant": "web",
+      "query": "follow-up",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 4,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 4112,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 93,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 1291.905,
+      "reserved_usd": 0.005
+    },
+    {
+      "variant": "web-full",
+      "query": "follow-up",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 4,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 4112,
+      "full_content_chars": 7281,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 88,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 395.768,
+      "reserved_usd": 0.007
+    },
+    {
+      "variant": "broad",
+      "query": "follow-up",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 8,
+      "unique_urls": 8,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Disponibilidad-y-l%C3%ADmites-de-la-funci%C3%B3n-Automatizaciones",
+        "https://help.clickup.com/hc/pt-br/articles/23477062949911-Disponibilidade-e-limites-dos-recursos-de-automa%C3%A7%C3%A3o",
+        "https://help.clickup.com/hc/de/articles/23477062949911-Verf%C3%BCgbarkeit-und-Grenzen-von-Automatisierungen",
+        "https://help.clickup.com/hc/es-419/articles/23477062949911-Disponibilidad-y-l%C3%ADmites-de-la-funci%C3%B3n-de-Automatizaciones"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 8,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 8194,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z",
+        "2026-11-11T04:01:11Z",
+        "2026-09-19T04:12:09Z",
+        "2026-09-19T06:07:05Z",
+        "2026-11-11T02:56:21Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 1338,
+      "provider_usage": {
+        "num_search_queries": 3,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": [
+        "ClickUp Business 10000 actions per month Workspace Automations feature availability and limits site:help.clickup.com",
+        "ClickUp Business Automations limits site:help.clickup.com",
+        "10000 actions per month Automations site:help.clickup.com"
+      ],
+      "latency_ms": 1650.577,
+      "reserved_usd": 0.015
+    },
+    {
+      "variant": "broad",
+      "query": "follow-up",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 8,
+      "unique_urls": 8,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Disponibilidad-y-l%C3%ADmites-de-la-funci%C3%B3n-Automatizaciones",
+        "https://help.clickup.com/hc/pt-br/articles/23477062949911-Disponibilidade-e-limites-dos-recursos-de-automa%C3%A7%C3%A3o",
+        "https://help.clickup.com/hc/de/articles/23477062949911-Verf%C3%BCgbarkeit-und-Grenzen-von-Automatisierungen",
+        "https://help.clickup.com/hc/es-419/articles/23477062949911-Disponibilidad-y-l%C3%ADmites-de-la-funci%C3%B3n-de-Automatizaciones"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 8,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 8194,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z",
+        "2026-11-11T04:01:11Z",
+        "2026-09-19T04:12:09Z",
+        "2026-09-19T06:07:05Z",
+        "2026-11-11T02:56:21Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 1266,
+      "provider_usage": {
+        "num_search_queries": 3,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": [
+        "ClickUp Business 10000 actions per month Workspace Automations feature availability and limits site:help.clickup.com",
+        "ClickUp Business Automations limits site:help.clickup.com",
+        "10000 actions per month Automations site:help.clickup.com"
+      ],
+      "latency_ms": 1622.437,
+      "reserved_usd": 0.015
+    },
+    {
+      "variant": "web-full",
+      "query": "follow-up",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 4,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 4112,
+      "full_content_chars": 7281,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 93,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 408.024,
+      "reserved_usd": 0.007
+    },
+    {
+      "variant": "web",
+      "query": "follow-up",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/en-us/articles/10936258508311-Track-your-Automations-Actions-usage",
+        "https://help.clickup.com/hc/it/articles/23477062949911-Automations-feature-availability-and-limits",
+        "https://help.clickup.com/hc/es/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "top4_official_rows": 4,
+      "official_rows": 4,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+      ],
+      "highlight_chars": 4112,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-16T08:29:06Z",
+        "2026-11-07T17:59:59Z",
+        "2026-05-07T06:09:06Z",
+        "2026-04-14T15:14:33Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 0,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 302.324,
+      "reserved_usd": 0.005
+    }
+  ]
+}

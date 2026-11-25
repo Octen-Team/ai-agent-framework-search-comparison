@@ -1,0 +1,15 @@
+{
+  "latest_octen_key": {
+    "http_status": 401,
+    "provider_code": 401,
+    "result_count": 0,
+    "duration_ms": 1165.389
+  },
+  "previously_authorized_octen_key": {
+    "http_status": 200,
+    "provider_code": 0,
+    "result_count": 1,
+    "duration_ms": 1133.0
+  },
+  "estimated_reservations_usd": 0.01
+}

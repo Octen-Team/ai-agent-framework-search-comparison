@@ -1,0 +1,78 @@
+{
+  "case": "mastra",
+  "condition": "all",
+  "repeat": 2,
+  "source_trace": "evidence/framework-live-current/frameworks/mastra--agent--parallel--r1/trace.jsonl",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "evidence_calls": 4,
+  "evidence_urls": [
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://clickup.com/pricing",
+    "https://clickup.com/pricing?agency_tier=elite",
+    "https://clickup.com/pricing?utm_source=google&utm_medium=cpc&utm_campaign=gs_cpc_ap_nnc_brand_trial_all-devices_cpc_lp_x_all-departments_alpha_kd-brand-ap-20230316&utm_content=all-countries_kw-target_text_all-industries_all-features_all-use-cases_clickup_pricing_exact&utm_term=e_clickup%20pricing%20plans&utm_creative=651395810585_BrandChampion-03072023_rsa&utm_custom1=&utm_custom2=&gad=1&gclid=REDACTED_1593397d9bc7",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/pricing",
+    "https://linear.app/pricing?ef=glancefyi",
+    "https://tinycommand.com/blogs/clickup-pricing-2026",
+    "https://www.onethreadapp.com/blog/clickup-pricing/",
+    "https://www.zenpilot.com/blog/how-to-choose-the-right-clickup-pricing-plan-for-your-agency/"
+  ],
+  "http_status": 200,
+  "status": "ok",
+  "score": {
+    "verified_slots": 6,
+    "slots": 6,
+    "reference_date": "2026-11-23",
+    "reference_date_matches": true,
+    "correct_slots_against_reference": 6,
+    "citations": 6,
+    "retrieved_citations": 6,
+    "vendor_domain_citations": 6,
+    "human_entailment": null
+  },
+  "facts": {
+    "linear_price": {
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_teams": {
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_insights": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "clickup_price": {
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    },
+    "clickup_automations": {
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    },
+    "clickup_google_sso": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    }
+  },
+  "reserved_usd": 0.0051495
+}

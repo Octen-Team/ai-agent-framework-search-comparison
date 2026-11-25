@@ -1,0 +1,76 @@
+{
+  "case": "openai-agents",
+  "condition": "first",
+  "repeat": 2,
+  "source_trace": "evidence/framework-live-current/frameworks/openai-agents--agent--parallel--r1/trace.jsonl",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "evidence_calls": 2,
+  "evidence_urls": [
+    "https://checkthat.ai/brands/clickup/pricing",
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://clickup.com/pricing",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/pricing",
+    "https://t0ggles.com/blog/linear-pricing-plans",
+    "https://www.rock.so/blog/clickup-pricing",
+    "https://www.usatoday.com/money/blueprint/business/project-management/clickup-pricing/"
+  ],
+  "http_status": 200,
+  "status": "ok",
+  "score": {
+    "verified_slots": 6,
+    "slots": 6,
+    "reference_date": "2026-11-23",
+    "reference_date_matches": true,
+    "correct_slots_against_reference": 6,
+    "citations": 6,
+    "retrieved_citations": 6,
+    "vendor_domain_citations": 6,
+    "human_entailment": null
+  },
+  "facts": {
+    "linear_price": {
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_teams": {
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_insights": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "clickup_price": {
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    },
+    "clickup_automations": {
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    },
+    "clickup_google_sso": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://clickup.com/pricing"
+      ]
+    }
+  },
+  "reserved_usd": 0.00409425
+}

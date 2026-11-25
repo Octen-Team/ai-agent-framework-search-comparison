@@ -1,0 +1,7 @@
+{
+  "python": "3.12.4",
+  "node": "24.16.0",
+  "platform": "macOS arm64",
+  "python_per_run": "versions.json in each run directory",
+  "node_lock": "../../mastra/package-lock.json"
+}

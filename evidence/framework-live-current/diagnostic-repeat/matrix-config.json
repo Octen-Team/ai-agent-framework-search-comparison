@@ -1,0 +1,30 @@
+{
+  "profile": "live",
+  "adapters": [
+    "pydantic-ai",
+    "smolagents"
+  ],
+  "repeat": 1,
+  "jobs": 2,
+  "date": "2026-11-23",
+  "budget": 5.0,
+  "cases": [
+    [
+      "agent",
+      "parallel"
+    ]
+  ],
+  "case_count": 2,
+  "mode": "live",
+  "preflight": {
+    "status": "ok",
+    "http_status": 200,
+    "error_code": null,
+    "error_type": null,
+    "model": "gpt-5.4-mini-2026-03-17"
+  },
+  "octen_key_present_in_dotenv": true,
+  "already_reserved_usd": 1.3815315,
+  "available_usd": 3.6184685,
+  "per_case_ceiling_usd": 1.80923425
+}

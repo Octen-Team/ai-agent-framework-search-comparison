@@ -1,0 +1,24 @@
+[project]
+name = "octen-agent-research"
+version = "0.1.0"
+description = "A controlled comparison of search-enabled agent frameworks"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx==0.28.1",
+    "openai>=1.109,<4",
+    "pydantic>=2.11,<3",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+searchbench = "searchbench.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/searchbench"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

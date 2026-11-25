@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+node_modules/
+runs/
+.DS_Store
+
+# Build products, local credentials, and transient database state
+dist/
+build/
+.coverage
+htmlcov/
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*.sqlite-shm
+*.sqlite-wal

@@ -1,0 +1,43 @@
+{
+  "profile": "live",
+  "adapters": [
+    "langchain",
+    "langgraph",
+    "openai-agents",
+    "pydantic-ai",
+    "crewai",
+    "llamaindex",
+    "google-adk",
+    "microsoft",
+    "haystack",
+    "smolagents",
+    "strands",
+    "agno",
+    "camel",
+    "mastra",
+    "vercel"
+  ],
+  "repeat": 1,
+  "jobs": 3,
+  "date": "2026-11-23",
+  "budget": 5.0,
+  "cases": [
+    [
+      "agent",
+      "parallel"
+    ]
+  ],
+  "case_count": 15,
+  "mode": "live",
+  "preflight": {
+    "status": "ok",
+    "http_status": 200,
+    "error_code": null,
+    "error_type": null,
+    "model": "gpt-5.4-mini-2026-03-17"
+  },
+  "octen_key_present_in_dotenv": true,
+  "already_reserved_usd": 0.56651525,
+  "available_usd": 4.43348475,
+  "per_case_ceiling_usd": 0.29556565
+}

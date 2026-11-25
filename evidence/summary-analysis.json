@@ -1,0 +1,670 @@
+{
+  "frameworks": {
+    "plain": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 33,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 835.844,
+      "sequential_wall_ms": 1094.886,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "langchain": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 12,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 2184.504,
+      "sequential_wall_ms": 2245.779,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "langgraph": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 27,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 2026.226,
+      "sequential_wall_ms": 2361.161,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "openai-agents": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 15,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 2247.825,
+      "sequential_wall_ms": 5146.806,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "pydantic-ai": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1702.669,
+      "sequential_wall_ms": 4662.436,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "crewai": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 3586.878,
+      "sequential_wall_ms": 6519.904,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "llamaindex": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 10,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 3167.931,
+      "sequential_wall_ms": 4995.269,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "google-adk": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 24,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 6595.695,
+      "sequential_wall_ms": 9137.925,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "microsoft": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 15,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1008.534,
+      "sequential_wall_ms": 2060.937,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "haystack": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 18,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1716.683,
+      "sequential_wall_ms": 2971.552,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "smolagents": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 16,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1344.897,
+      "sequential_wall_ms": 1434.297,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "strands": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1583.213,
+      "sequential_wall_ms": 2092.771,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "agno": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 11,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1221.852,
+      "sequential_wall_ms": 1878.477,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "camel": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 0.0,
+      "parallel_wall_ms": 3025.743,
+      "sequential_wall_ms": 3313.484,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "mastra": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 39,
+      "shared_source_lines_for_typescript": 33,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1707.647,
+      "sequential_wall_ms": 2535.17,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "vercel": {
+      "cases": 9,
+      "pass": 9,
+      "adapter_source_lines": 39,
+      "shared_source_lines_for_typescript": 33,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 647.017,
+      "sequential_wall_ms": 588.76,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    }
+  },
+  "single_worker": {
+    "plain": {
+      "cases": 8,
+      "pass": 8,
+      "adapter_source_lines": 33,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 516.103,
+      "sequential_wall_ms": 498.651,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "langgraph": {
+      "cases": 8,
+      "pass": 8,
+      "adapter_source_lines": 27,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1043.804,
+      "sequential_wall_ms": 1003.838,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "pydantic-ai": {
+      "cases": 8,
+      "pass": 8,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 883.921,
+      "sequential_wall_ms": 949.632,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "vercel": {
+      "cases": 8,
+      "pass": 8,
+      "adapter_source_lines": 39,
+      "shared_source_lines_for_typescript": 33,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 508.475,
+      "sequential_wall_ms": 500.436,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    }
+  },
+  "evidence_sufficiency": {
+    "plain": {
+      "cases": 2,
+      "pass": 2,
+      "adapter_source_lines": 33,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 552.079,
+      "sequential_wall_ms": null,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "langgraph": {
+      "cases": 2,
+      "pass": 2,
+      "adapter_source_lines": 27,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 1038.677,
+      "sequential_wall_ms": null,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "pydantic-ai": {
+      "cases": 2,
+      "pass": 2,
+      "adapter_source_lines": 13,
+      "shared_source_lines_for_typescript": null,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 865.525,
+      "sequential_wall_ms": null,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    },
+    "vercel": {
+      "cases": 2,
+      "pass": 2,
+      "adapter_source_lines": 39,
+      "shared_source_lines_for_typescript": 33,
+      "parallel_overlap_pairs": 1.0,
+      "parallel_wall_ms": 410.497,
+      "sequential_wall_ms": null,
+      "model_turns": 3.0,
+      "tool_calls": 3.0
+    }
+  },
+  "octen": {
+    "provider-live": {
+      "web": {
+        "cases": 6,
+        "successful": 6,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 370.821,
+        "octen_median_ms": 48.5,
+        "rows": 24,
+        "absolute_vendor_rows": 14,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 33364,
+        "full_content_chars": 0
+      },
+      "web-filtered": {
+        "cases": 6,
+        "successful": 6,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 415.124,
+        "octen_median_ms": 98.5,
+        "rows": 24,
+        "absolute_vendor_rows": 24,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 33604,
+        "full_content_chars": 0
+      },
+      "web-full": {
+        "cases": 6,
+        "successful": 6,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 421.211,
+        "octen_median_ms": 106.0,
+        "rows": 24,
+        "absolute_vendor_rows": 14,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 33364,
+        "full_content_chars": 44372
+      },
+      "broad": {
+        "cases": 6,
+        "successful": 6,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 1630.822,
+        "octen_median_ms": 1308.0,
+        "rows": 54,
+        "absolute_vendor_rows": 26,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 61354,
+        "full_content_chars": 0
+      },
+      "premier": {
+        "cases": 6,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "extract-standard": {
+        "cases": 2,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "extract-advanced": {
+        "cases": 2,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "python-sdk": {
+        "cases": 1,
+        "successful": 0,
+        "http_statuses": [],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      }
+    },
+    "provider-live-additional": {
+      "web-dynamic": {
+        "cases": 4,
+        "successful": 4,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 484.226,
+        "octen_median_ms": 48.5,
+        "rows": 16,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 20612,
+        "full_content_chars": 0
+      },
+      "pulse-lite": {
+        "cases": 4,
+        "successful": 4,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 391.935,
+        "octen_median_ms": 2.5,
+        "rows": 16,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 16,
+        "scheme_less_vendor_rows": 10,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "pulse-standard": {
+        "cases": 4,
+        "successful": 4,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 444.233,
+        "octen_median_ms": 10.0,
+        "rows": 16,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 4,
+        "scheme_less_vendor_rows": 2,
+        "highlight_chars": 29682,
+        "full_content_chars": 0
+      }
+    },
+    "provider-live-auth-followup": {
+      "web": {
+        "cases": 3,
+        "successful": 3,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 430.287,
+        "octen_median_ms": 111.0,
+        "rows": 12,
+        "absolute_vendor_rows": 7,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 16682,
+        "full_content_chars": 0
+      },
+      "web-filtered": {
+        "cases": 3,
+        "successful": 3,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 475.241,
+        "octen_median_ms": 119.0,
+        "rows": 12,
+        "absolute_vendor_rows": 12,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 16802,
+        "full_content_chars": 0
+      },
+      "web-full": {
+        "cases": 3,
+        "successful": 3,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 423.035,
+        "octen_median_ms": 115.0,
+        "rows": 12,
+        "absolute_vendor_rows": 7,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 16682,
+        "full_content_chars": 22186
+      },
+      "broad": {
+        "cases": 3,
+        "successful": 3,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 1699.542,
+        "octen_median_ms": 1376.0,
+        "rows": 27,
+        "absolute_vendor_rows": 13,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 30677,
+        "full_content_chars": 0
+      },
+      "premier": {
+        "cases": 3,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "extract-standard": {
+        "cases": 1,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "extract-advanced": {
+        "cases": 1,
+        "successful": 0,
+        "http_statuses": [
+          403
+        ],
+        "client_median_ms": null,
+        "octen_median_ms": null,
+        "rows": 0,
+        "absolute_vendor_rows": 0,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 0,
+        "full_content_chars": 0
+      },
+      "python-sdk": {
+        "cases": 1,
+        "successful": 1,
+        "http_statuses": [],
+        "client_median_ms": 1189.935,
+        "octen_median_ms": null,
+        "rows": 4,
+        "absolute_vendor_rows": 2,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 5326,
+        "full_content_chars": 0
+      }
+    },
+    "provider-live-followup": {
+      "web": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 936.683,
+        "octen_median_ms": 43.0,
+        "rows": 8,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 8428,
+        "full_content_chars": 0
+      },
+      "web-full": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 496.761,
+        "octen_median_ms": 104.0,
+        "rows": 8,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 8428,
+        "full_content_chars": 14628
+      },
+      "broad": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 1583.109,
+        "octen_median_ms": 1198.5,
+        "rows": 18,
+        "absolute_vendor_rows": 18,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 19102,
+        "full_content_chars": 0
+      }
+    },
+    "provider-live-followup-seeded": {
+      "web": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 797.115,
+        "octen_median_ms": 46.5,
+        "rows": 8,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 8224,
+        "full_content_chars": 0
+      },
+      "web-full": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 401.896,
+        "octen_median_ms": 90.5,
+        "rows": 8,
+        "absolute_vendor_rows": 8,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 8224,
+        "full_content_chars": 14562
+      },
+      "broad": {
+        "cases": 2,
+        "successful": 2,
+        "http_statuses": [
+          200
+        ],
+        "client_median_ms": 1636.507,
+        "octen_median_ms": 1302.0,
+        "rows": 16,
+        "absolute_vendor_rows": 16,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 16388,
+        "full_content_chars": 0
+      }
+    },
+    "provider-live-sdk": {
+      "python-sdk": {
+        "cases": 1,
+        "successful": 1,
+        "http_statuses": [],
+        "client_median_ms": 1535.999,
+        "octen_median_ms": null,
+        "rows": 4,
+        "absolute_vendor_rows": 2,
+        "scheme_less_rows": 0,
+        "scheme_less_vendor_rows": 0,
+        "highlight_chars": 5326,
+        "full_content_chars": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "as_of": "2026-11-23",
+  "facts": [
+    {
+      "id": "linear_price",
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "Linear Business is advertised at $16 per user/month billed yearly on the pricing page."
+    },
+    {
+      "id": "linear_teams",
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "The Linear pricing page shows Business includes Unlimited teams."
+    },
+    {
+      "id": "linear_insights",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing"
+      ],
+      "note": "The Linear pricing page lists Linear Insights under Business."
+    },
+    {
+      "id": "clickup_price",
+      "status": "verified",
+      "value": "17",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "ClickUp Business is advertised at $17 per user/month billed yearly, with a higher regular price also shown."
+    },
+    {
+      "id": "clickup_automations",
+      "status": "verified",
+      "value": "10000",
+      "citations": [
+        "https://clickup.com/pricing"
+      ],
+      "note": "The ClickUp pricing page shows Business includes 10K automations per month."
+    },
+    {
+      "id": "clickup_google_sso",
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://clickup.com/pricing",
+        "https://help.clickup.com/hc/en-us/articles/6305043992343-Intro-to-single-sign-on-SSO",
+        "https://help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on"
+      ],
+      "note": "ClickUp’s pricing page and help docs state Google SSO is included on the Business plan and above."
+    }
+  ],
+  "summary": "As of 2026-11-23, Linear’s Business plan is publicly advertised at $16 per user/month billed yearly, includes unlimited teams, and includes Linear Insights. ClickUp’s Business plan is publicly advertised at $17 per user/month billed yearly, includes 10K automations per month, and includes Google SSO."
+}

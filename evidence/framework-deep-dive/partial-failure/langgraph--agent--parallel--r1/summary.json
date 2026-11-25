@@ -1,0 +1,73 @@
+{
+  "adapter": "langgraph",
+  "scenario": "agent",
+  "dispatch": "parallel",
+  "mode": "live",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "as_of": "2026-11-23",
+  "tool_study": "partial-failure",
+  "os": "macOS-15.4.1-arm64-arm-64bit",
+  "python": "3.12.4",
+  "provider_options": {
+    "mode": "web",
+    "count": 4,
+    "highlight_max_tokens": 256
+  },
+  "budget_ceiling_usd": 0.205319640625,
+  "token_source": "OpenAI",
+  "openai_model_probe": {
+    "status": "ok",
+    "http_status": 200,
+    "error_code": null,
+    "error_type": null,
+    "model": "gpt-5.4-mini-2026-03-17"
+  },
+  "adapter_ms": 8086.233,
+  "status": "failed",
+  "error": {
+    "type": "ValidationError",
+    "message": "1 validation error for Report\nfacts.1\n  Value error, use a normalized value for verified facts [type=value_error, input_value={'id': 'linear_teams', 's...for the Business plan.'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+  },
+  "model_requests": 3,
+  "max_model_tool_batch": 2,
+  "tool_requests": 3,
+  "tools_started": 3,
+  "tool_rejections": 0,
+  "tool_attempts": 3,
+  "failed_attempts": 1,
+  "terminal_tool_failures": 1,
+  "overlapping_tool_pairs": 1,
+  "input_tokens": 5924,
+  "output_tokens": 470,
+  "model_responses_with_usage": 3,
+  "e2e_ms": 8989.276,
+  "estimated_committed_usd": 0.016558,
+  "openai_http_attempts": 3,
+  "openai_http_successes": 3,
+  "model_search_calls": 3,
+  "model_search_rounds": 2,
+  "model_followup_search_calls": 1,
+  "developer_prefetch_calls": 0,
+  "octen_http_attempts": 2,
+  "octen_http_successes": 2,
+  "octen_response_latency_ms": [
+    1044.373,
+    419.039
+  ],
+  "octen_reported_search_queries": 2,
+  "octen_success_responses_with_usage": 2,
+  "octen_public_price_estimate_usd": 0.002,
+  "source_urls_visible_to_model": 8,
+  "model_visible_evidence_urls": [
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://clickup.com/pricing",
+    "https://help.clickup.com/hc/en-us/articles/10129535087383-Intro-to-pricing",
+    "https://help.clickup.com/hc/en-us/articles/6303314345623-Upgrade-your-plan",
+    "https://linear.app/pricing",
+    "https://linear.app/pricing?ef=glancefyi",
+    "https://www.bardeen.ai/answers/how-much-does-linear-app-cost",
+    "https://www.rock.so/blog/clickup-pricing"
+  ],
+  "openai_list_price_estimate_usd": 0.006558,
+  "budget_limit_reached": false
+}

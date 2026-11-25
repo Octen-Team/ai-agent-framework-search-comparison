@@ -1,0 +1,25 @@
+{
+  "case": "mastra",
+  "condition": "first",
+  "repeat": 1,
+  "source_trace": "evidence/framework-live-current/frameworks/mastra--agent--parallel--r1/trace.jsonl",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "evidence_calls": 2,
+  "evidence_urls": [
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://clickup.com/pricing",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/pricing",
+    "https://linear.app/pricing?ef=glancefyi",
+    "https://tinycommand.com/blogs/clickup-pricing-2026",
+    "https://www.onethreadapp.com/blog/clickup-pricing/",
+    "https://www.zenpilot.com/blog/how-to-choose-the-right-clickup-pricing-plan-for-your-agency/"
+  ],
+  "http_status": 200,
+  "status": "failed",
+  "error": {
+    "type": "ValidationError",
+    "message": "3 validation errors for Report\nfacts.0.value\n  Input should be a valid string [type=string_type, input_value=16, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nfacts.3.value\n  Input should be a valid string [type=string_type, input_value=17, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type\nfacts.4.value\n  Input should be a valid string [type=string_type, input_value=10000, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+  },
+  "reserved_usd": 0.00452475
+}

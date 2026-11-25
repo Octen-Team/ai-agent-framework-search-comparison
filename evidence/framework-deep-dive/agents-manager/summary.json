@@ -1,0 +1,70 @@
+{
+  "kind": "agents-manager",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "mode": "live",
+  "task_date": "2026-11-23",
+  "manager_calls": [
+    {
+      "turn": 1,
+      "name": "research_linear",
+      "id": "call_PKfEhI5Xkgu0J4AQfUnfp94R"
+    },
+    {
+      "turn": 1,
+      "name": "research_clickup",
+      "id": "call_ldlyrii9Hheuh95xTY21TRfb"
+    }
+  ],
+  "agents_sdk_version": "0.25.0",
+  "score": {
+    "verified_slots": 6,
+    "slots": 6,
+    "reference_date": "2026-11-23",
+    "reference_date_matches": true,
+    "correct_slots_against_reference": 6,
+    "citations": 8,
+    "retrieved_citations": 8,
+    "vendor_domain_citations": 8,
+    "human_entailment": null
+  },
+  "status": "ok",
+  "openai_http_attempts": 6,
+  "openai_http_successes": 6,
+  "model_search_calls": 5,
+  "model_search_rounds": 2,
+  "model_followup_search_calls": 3,
+  "developer_prefetch_calls": 0,
+  "octen_http_attempts": 5,
+  "octen_http_successes": 5,
+  "octen_response_latency_ms": [
+    884.065,
+    938.667,
+    1076.188,
+    1082.485,
+    395.539
+  ],
+  "octen_reported_search_queries": 5,
+  "octen_success_responses_with_usage": 5,
+  "octen_public_price_estimate_usd": 0.005,
+  "source_urls_visible_to_model": 14,
+  "model_visible_evidence_urls": [
+    "https://clickup.com/es-ES/pricing",
+    "https://clickup.com/pricing",
+    "https://clickup.com/pricing?agency_tier=elite",
+    "https://clickup.com/pricing?utm_source=google&utm_medium=cpc&utm_campaign=gs_cpc_ap_nnc_brand_trial_all-devices_cpc_lp_x_all-departments_alpha_kd-brand-ap-20230316&utm_content=all-countries_kw-target_text_all-industries_all-features_all-use-cases_clickup_pricing_exact&utm_term=e_clickup%20pricing%20plans&utm_creative=651395810585_BrandChampion-03072023_rsa&utm_custom1=&utm_custom2=&gad=1&gclid=REDACTED_1593397d9bc7",
+    "https://help.clickup.com/hc/de/articles/10129535087383-Einf%C3%BChrung-in-die-Preisgestaltung",
+    "https://help.clickup.com/hc/en-us/articles/6305043992343-Intro-to-single-sign-on-SSO",
+    "https://help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on",
+    "https://help.clickup.com/hc/es-419/articles/6305043992343-Single-Sign-On-SSO-overview",
+    "https://help.clickup.com/hc/it/articles/6305105918615-Google-Single-Sign-On",
+    "https://linear.app/docs/ai-credits",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/docs/teams",
+    "https://linear.app/pricing",
+    "https://linear.app/pricing?ef=glancefyi"
+  ],
+  "openai_list_price_estimate_usd": 0.0126195,
+  "budget_limit_reached": false,
+  "e2e_ms": 13221.088,
+  "estimated_committed_usd": 0.0376195
+}

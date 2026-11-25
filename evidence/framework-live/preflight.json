@@ -1,0 +1,12 @@
+{
+  "openai_model_lookup": {
+    "status": "failed",
+    "http_status": 401,
+    "error_code": "invalid_api_key",
+    "error_type": "invalid_request_error",
+    "model": "gpt-5.4-mini-2026-03-17"
+  },
+  "octen_key_present_in_dotenv": true,
+  "credential_source": ".env",
+  "status": "blocked_model_authentication"
+}

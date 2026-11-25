@@ -1,0 +1,178 @@
+[
+  {
+    "case": "plain",
+    "condition": "first",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 3,
+    "clickup_automations": null,
+    "matched_citations": 3,
+    "reference_values_only": true,
+    "evidence": "plain/first-r1/output.txt"
+  },
+  {
+    "case": "plain",
+    "condition": "all",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "plain/all-r1/output.txt"
+  },
+  {
+    "case": "plain",
+    "condition": "all",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "plain/all-r2/output.txt"
+  },
+  {
+    "case": "plain",
+    "condition": "first",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 3,
+    "clickup_automations": null,
+    "matched_citations": 3,
+    "reference_values_only": true,
+    "evidence": "plain/first-r2/output.txt"
+  },
+  {
+    "case": "openai-agents",
+    "condition": "first",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "openai-agents/first-r1/output.txt"
+  },
+  {
+    "case": "openai-agents",
+    "condition": "all",
+    "repeat": 1,
+    "schema_status": "failed",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": null,
+    "reference_values_only": true,
+    "evidence": "openai-agents/all-r1/output.txt"
+  },
+  {
+    "case": "openai-agents",
+    "condition": "all",
+    "repeat": 2,
+    "schema_status": "failed",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": null,
+    "reference_values_only": true,
+    "evidence": "openai-agents/all-r2/output.txt"
+  },
+  {
+    "case": "openai-agents",
+    "condition": "first",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "openai-agents/first-r2/output.txt"
+  },
+  {
+    "case": "pydantic-ai",
+    "condition": "first",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "pydantic-ai/first-r1/output.txt"
+  },
+  {
+    "case": "pydantic-ai",
+    "condition": "all",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 8,
+    "reference_values_only": true,
+    "evidence": "pydantic-ai/all-r1/output.txt"
+  },
+  {
+    "case": "pydantic-ai",
+    "condition": "all",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 8,
+    "reference_values_only": true,
+    "evidence": "pydantic-ai/all-r2/output.txt"
+  },
+  {
+    "case": "pydantic-ai",
+    "condition": "first",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "pydantic-ai/first-r2/output.txt"
+  },
+  {
+    "case": "mastra",
+    "condition": "first",
+    "repeat": 1,
+    "schema_status": "failed",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": null,
+    "reference_values_only": true,
+    "evidence": "mastra/first-r1/output.txt"
+  },
+  {
+    "case": "mastra",
+    "condition": "all",
+    "repeat": 1,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "mastra/all-r1/output.txt"
+  },
+  {
+    "case": "mastra",
+    "condition": "all",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "mastra/all-r2/output.txt"
+  },
+  {
+    "case": "mastra",
+    "condition": "first",
+    "repeat": 2,
+    "schema_status": "ok",
+    "value_only_matches": 6,
+    "clickup_automations": "10000",
+    "matched_citations": 6,
+    "reference_values_only": true,
+    "evidence": "mastra/first-r2/output.txt"
+  }
+]

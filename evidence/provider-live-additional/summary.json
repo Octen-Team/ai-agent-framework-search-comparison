@@ -1,0 +1,475 @@
+{
+  "mode": "provider-only-live",
+  "status": "completed",
+  "budget_ceiling_usd": 0.1,
+  "estimated_committed_usd": 0.0216,
+  "config": {
+    "queries": {
+      "linear": "Linear Business plan pricing annual per user unlimited teams Linear Insights",
+      "clickup": "ClickUp Business plan pricing billed annually Google SSO monthly Workspace automation action limit",
+      "comparison": "Compare Linear Business and ClickUp Business plan annual seat pricing Linear team limit and ClickUp monthly Workspace automation actions",
+      "follow-up": "ClickUp Business monthly Workspace Automation Actions limit by plan site:help.clickup.com"
+    },
+    "extraction_urls": [
+      "https://linear.app/pricing",
+      "https://clickup.com/pricing",
+      "https://help.clickup.com/hc/en-us/articles/23477062949911-Automations-feature-availability-and-limits"
+    ],
+    "repeat": 2,
+    "count": 4,
+    "highlight_max_tokens": 256,
+    "only": "additional",
+    "sdk_enabled": false,
+    "httpx_version": "0.28.1"
+  },
+  "cases": [
+    {
+      "variant": "web-dynamic",
+      "query": "linear",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://linear.app/pricing",
+        "https://linear.app/pricing?ef=glancefyi",
+        "https://checkthat.ai/brands/linear/pricing",
+        "https://ones.com/blog/linear-pricing-plans-2026/"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "linear.app"
+      ],
+      "known_primary_urls": [
+        "https://linear.app/pricing"
+      ],
+      "highlight_chars": 5326,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T06:09:15Z",
+        "2026-02-07T04:56:04Z",
+        "2026-11-20T20:13:33Z",
+        "2026-11-13T22:48:52Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 102,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 1406.829,
+      "reserved_usd": 0.005
+    },
+    {
+      "variant": "pulse-lite",
+      "query": "linear",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "linear.app/pricing",
+        "reddit.com/r/Linear/comments/1ax5l2w/pricing_linear_i_have_to_pay_for_all_members_very",
+        "linear.app/docs/billing-and-plans",
+        "get-alfred.ai/blog/is-linear-worth-it"
+      ],
+      "top4_official_rows": 0,
+      "official_rows": 0,
+      "official_domains": [],
+      "known_primary_urls": [],
+      "highlight_chars": 0,
+      "full_content_chars": 0,
+      "crawled_timestamps": [],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 3,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "lite"
+      },
+      "generated_queries": null,
+      "latency_ms": 395.563,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "pulse-standard",
+      "query": "linear",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://linear.app/pricing",
+        "https://reddit.com/r/Linear/comments/1ax5l2w/pricing_linear_i_have_to_pay_for_all_members_very",
+        "https://linear.app/docs/billing-and-plans",
+        "https://get-alfred.ai/blog/is-linear-worth-it"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "linear.app"
+      ],
+      "known_primary_urls": [
+        "https://linear.app/pricing"
+      ],
+      "highlight_chars": 10110,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T06:09:15Z",
+        "2026-10-27T10:24:30Z",
+        "2026-11-23T06:19:07Z",
+        "2026-11-21T13:18:14Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 12,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "standard"
+      },
+      "generated_queries": null,
+      "latency_ms": 458.477,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "web-dynamic",
+      "query": "clickup",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://clickup.com/pricing",
+        "https://usecarly.com/blog/clickup-pricing",
+        "https://www.vendr.com/marketplace/clickup",
+        "https://help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://clickup.com/pricing"
+      ],
+      "highlight_chars": 4980,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T05:40:32Z",
+        "2026-10-28T00:43:12Z",
+        "2026-11-21T14:20:15Z",
+        "2026-11-15T22:18:03Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 97,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 474.297,
+      "reserved_usd": 0.005
+    },
+    {
+      "variant": "pulse-lite",
+      "query": "clickup",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan",
+        "reddit.com/r/clickup/comments/1rj7dzj/clickups_pricing_is_a_ripoff",
+        "clickup.com/pricing",
+        "help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on"
+      ],
+      "top4_official_rows": 0,
+      "official_rows": 0,
+      "official_domains": [],
+      "known_primary_urls": [],
+      "highlight_chars": 0,
+      "full_content_chars": 0,
+      "crawled_timestamps": [],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 3,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "lite"
+      },
+      "generated_queries": null,
+      "latency_ms": 388.308,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "pulse-standard",
+      "query": "clickup",
+      "repeat": 1,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan",
+        "reddit.com/r/clickup/comments/1rj7dzj/clickups_pricing_is_a_ripoff",
+        "https://clickup.com/pricing",
+        "help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://clickup.com/pricing"
+      ],
+      "highlight_chars": 4731,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-15T22:18:03Z",
+        "2026-11-23T05:40:32Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 9,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "standard"
+      },
+      "generated_queries": null,
+      "latency_ms": 429.99,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "pulse-standard",
+      "query": "linear",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://linear.app/pricing",
+        "https://reddit.com/r/Linear/comments/1ax5l2w/pricing_linear_i_have_to_pay_for_all_members_very",
+        "https://linear.app/docs/billing-and-plans",
+        "https://get-alfred.ai/blog/is-linear-worth-it"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "linear.app"
+      ],
+      "known_primary_urls": [
+        "https://linear.app/pricing"
+      ],
+      "highlight_chars": 10110,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T06:09:15Z",
+        "2026-10-27T10:24:30Z",
+        "2026-11-23T06:19:07Z",
+        "2026-11-21T13:18:14Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 11,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "standard"
+      },
+      "generated_queries": null,
+      "latency_ms": 494.114,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "pulse-lite",
+      "query": "linear",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "linear.app/pricing",
+        "reddit.com/r/Linear/comments/1ax5l2w/pricing_linear_i_have_to_pay_for_all_members_very",
+        "linear.app/docs/billing-and-plans",
+        "get-alfred.ai/blog/is-linear-worth-it"
+      ],
+      "top4_official_rows": 0,
+      "official_rows": 0,
+      "official_domains": [],
+      "known_primary_urls": [],
+      "highlight_chars": 0,
+      "full_content_chars": 0,
+      "crawled_timestamps": [],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 2,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "lite"
+      },
+      "generated_queries": null,
+      "latency_ms": 414.936,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "web-dynamic",
+      "query": "linear",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://linear.app/pricing",
+        "https://linear.app/pricing?ef=glancefyi",
+        "https://checkthat.ai/brands/linear/pricing",
+        "https://ones.com/blog/linear-pricing-plans-2026/"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "linear.app"
+      ],
+      "known_primary_urls": [
+        "https://linear.app/pricing"
+      ],
+      "highlight_chars": 5326,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T06:09:15Z",
+        "2026-02-07T04:56:04Z",
+        "2026-11-20T20:13:33Z",
+        "2026-11-13T22:48:52Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 0,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 336.244,
+      "reserved_usd": 0.005
+    },
+    {
+      "variant": "pulse-standard",
+      "query": "clickup",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan",
+        "reddit.com/r/clickup/comments/1rj7dzj/clickups_pricing_is_a_ripoff",
+        "https://clickup.com/pricing",
+        "help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://clickup.com/pricing"
+      ],
+      "highlight_chars": 4731,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-15T22:18:03Z",
+        "2026-11-23T05:40:32Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 9,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "standard"
+      },
+      "generated_queries": null,
+      "latency_ms": 377.967,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "pulse-lite",
+      "query": "clickup",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan",
+        "reddit.com/r/clickup/comments/1rj7dzj/clickups_pricing_is_a_ripoff",
+        "clickup.com/pricing",
+        "help.clickup.com/hc/en-us/articles/6305105918615-Google-single-sign-on"
+      ],
+      "top4_official_rows": 0,
+      "official_rows": 0,
+      "official_domains": [],
+      "known_primary_urls": [],
+      "highlight_chars": 0,
+      "full_content_chars": 0,
+      "crawled_timestamps": [],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 2,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0,
+        "billed_mode": "lite"
+      },
+      "generated_queries": null,
+      "latency_ms": 360.998,
+      "reserved_usd": 0.0002
+    },
+    {
+      "variant": "web-dynamic",
+      "query": "clickup",
+      "repeat": 2,
+      "status": "ok",
+      "rows": 4,
+      "unique_urls": 4,
+      "urls": [
+        "https://clickup.com/pricing",
+        "https://usecarly.com/blog/clickup-pricing",
+        "https://www.vendr.com/marketplace/clickup",
+        "https://help.clickup.com/hc/en-us/articles/6303244318999-Pricing-per-user-role-and-plan"
+      ],
+      "top4_official_rows": 2,
+      "official_rows": 2,
+      "official_domains": [
+        "clickup.com"
+      ],
+      "known_primary_urls": [
+        "https://clickup.com/pricing"
+      ],
+      "highlight_chars": 4980,
+      "full_content_chars": 0,
+      "crawled_timestamps": [
+        "2026-11-23T05:40:32Z",
+        "2026-10-28T00:43:12Z",
+        "2026-11-21T14:20:15Z",
+        "2026-11-15T22:18:03Z"
+      ],
+      "http_status": 200,
+      "provider_code": 0,
+      "provider_latency_ms": 0,
+      "provider_usage": {
+        "num_search_queries": 1,
+        "full_content_extra_count": 0
+      },
+      "generated_queries": null,
+      "latency_ms": 494.156,
+      "reserved_usd": 0.005
+    }
+  ]
+}

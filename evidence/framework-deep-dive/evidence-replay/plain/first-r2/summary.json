@@ -1,0 +1,66 @@
+{
+  "case": "plain",
+  "condition": "first",
+  "repeat": 2,
+  "source_trace": "evidence/framework-live-current/plain-baseline/trace.jsonl",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "evidence_calls": 1,
+  "evidence_urls": [
+    "https://checkthat.ai/brands/linear/pricing",
+    "https://linear.app/docs/billing-and-plans",
+    "https://linear.app/pricing",
+    "https://linear.app/pricing?ef=glancefyi"
+  ],
+  "http_status": 200,
+  "status": "ok",
+  "score": {
+    "verified_slots": 3,
+    "slots": 6,
+    "reference_date": "2026-11-23",
+    "reference_date_matches": true,
+    "correct_slots_against_reference": 3,
+    "citations": 3,
+    "retrieved_citations": 3,
+    "vendor_domain_citations": 3,
+    "human_entailment": null
+  },
+  "facts": {
+    "linear_price": {
+      "status": "verified",
+      "value": "16",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_teams": {
+      "status": "verified",
+      "value": "unlimited",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "linear_insights": {
+      "status": "verified",
+      "value": "yes",
+      "citations": [
+        "https://linear.app/pricing"
+      ]
+    },
+    "clickup_price": {
+      "status": "unknown",
+      "value": null,
+      "citations": []
+    },
+    "clickup_automations": {
+      "status": "unknown",
+      "value": null,
+      "citations": []
+    },
+    "clickup_google_sso": {
+      "status": "unknown",
+      "value": null,
+      "citations": []
+    }
+  },
+  "reserved_usd": 0.00275775
+}
